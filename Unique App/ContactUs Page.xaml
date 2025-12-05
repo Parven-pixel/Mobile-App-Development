@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Unique_App.ContactUs_Page" Title="Contact Us" BackgroundColor="White" >
+    
+        <Grid  >
+        <Image Source="uniten3" HorizontalOptions="Center" VerticalOptions="Start" ></Image>
+        
+        <Grid RowSpacing="30" Padding="10" VerticalOptions="CenterAndExpand"  > 
+        <Grid.ColumnDefinitions>
+
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="10"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+        
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+
+        <!--Phone & SMS-->
+            
+        <Image Source="call1.png" Grid.Row="0" BackgroundColor="Transparent"  />
+            <Button Grid.Column="1" Grid.Row="0" VerticalOptions="Center" Text="+603-8921 2020 " TextColor="white" Clicked="Button_Clicked_1" BackgroundColor="  #9516F8" />
+        <!--Email-->
+        <Image Source="email.png" Grid.Row="1" BackgroundColor="Transparent"/>
+            <Button Grid.Column="1" Grid.Row="1" VerticalOptions="Center" Text="haron@uniten.edu.my " TextColor="white" Clicked="Button_Clicked_3" BackgroundColor="  #9516F8"/>
+        <!--Address-->
+        <Image Source="navigate.png" Grid.Row="2"  BackgroundColor="Transparent" />
+        <StackLayout Grid.Column="1" Grid.Row="2" VerticalOptions="Center">
+        
+            <Button Grid.Column="1" Grid.Row="2" VerticalOptions="Center" Text="Universiti Tenaga Nasional 
+Putrajaya Campus
+Jalan IKRAM-UNITEN
+43000 
+                    Kajang, 
+Selangor
+MALAYSIA " TextColor="white" Clicked="Button_Clicked_2" BackgroundColor="  #9516F8" />
+
+
+        </StackLayout>
+
+        </Grid>
+    </Grid>
+
+</ContentPage>

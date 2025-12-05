@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Unique_App.StationPage"
+             Title="Quarantine Station">
+   
+    <ContentPage.Content>
+        
+        <ScrollView>
+            <StackLayout  BackgroundColor="White">
+            <Image Source="Ilmu.jpg"  />
+            
+                <StackLayout HorizontalOptions="CenterAndExpand" BackgroundColor="White">
+                <Label Text=" Ilmu Apartment " Style="{DynamicResource SubtitleStyle}" />
+                <StackLayout HorizontalOptions="CenterAndExpand">
+                    <Label Text="Quarantine Station" Style="{DynamicResource BodyStyle}" />
+                </StackLayout>
+            </StackLayout>
+
+            <StackLayout Margin="10">
+                <Label Text="Start Date:" />
+                <DatePicker x:Name="startDatePicker" Format="D" Margin="30, 0, 0, 30"  IsEnabled="True" DateSelected="startDatePicker_DateSelected"/>
+                
+                <Label Text="End Date:" />
+                    <DatePicker x:Name="endDatePicker"  Format="D" Margin="30, 0, 0, 30" DateSelected="endDatePicker_DateSelected"  />
+                    <Button x:Name="btnSave" Text="Check-In"  BackgroundColor="  #9516F8" BorderColor="WhiteSmoke" TextColor="White" Clicked="btnSave_Clicked"  />
+                </StackLayout>
+
+        </StackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://xamarin.com/schemas/2014/forms"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="Unique_App.Menu"
+            xmlns:android="clr-namespace:Xamarin.Forms.PlatformConfiguration.AndroidSpecific;assembly=Xamarin.Forms.Core" 
+            android:TabbedPage.ToolbarPlacement="Bottom"
+            BarBackgroundColor="#9516F8"
+            BarTextColor="White"
+            Title="                    UNIQU"  >
+
+    <ContentPage Title="Home" BackgroundImageSource="splash">
+        <Grid>
+            <Button x:Name="Welcome " Text="" BackgroundColor="Transparent" TextColor="white"  CornerRadius="100" IsEnabled="False" VerticalOptions="Start" HorizontalOptions="StartAndExpand"/>
+            <Button x:Name="Logout" Text="Logout" BackgroundColor="Transparent" TextColor="white"  CornerRadius="100" Clicked="Logout_Clicked" VerticalOptions="Start" HorizontalOptions="EndAndExpand"/>
+
+            <Grid Margin="70,350,50,50" BackgroundColor="Transparent">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"  />
+                <RowDefinition Height="100" />
+                <RowDefinition Height="100" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="120" />
+                <ColumnDefinition  Width="120" />
+            </Grid.ColumnDefinitions>
+                
+                <Button BackgroundColor="#D080FC" Grid.Row="0" Grid.Column="0" Text="Register" TextColor="White" CornerRadius="100"  Clicked="NavigateButton_OnClicked2"   />
+                <Button BackgroundColor="#D080FC" Grid.Row="0" Grid.Column="1" Text="SOP" TextColor="White" CornerRadius="100" Clicked="Button_Clicked"/>
+                <Button BackgroundColor="#D080FC" Grid.Row="1" Grid.Column="0" Text="About" TextColor="White" CornerRadius="100" Clicked="NavigateButton_OnClicked"/>
+                <Button BackgroundColor="#D080FC" Grid.Row="1" Grid.Column="1" Text="Contact Us" TextColor="White" CornerRadius="100" Clicked="Button_Clicked_2" />
+            <!--<Button x:Name="Logout" Text="Logout" Grid.Row="2" Grid.Column="1" BackgroundColor="#ACA5CC" TextColor="White"  CornerRadius="100" Clicked="Logout_Clicked"/>-->
+
+
+            </Grid>
+        </Grid>
+    </ContentPage>
+
+    <ContentPage Title="Record" >
+
+        <StackLayout>
+            <Label Text=""  VerticalOptions="CenterAndExpand" HorizontalOptions="CenterAndExpand" />
+            <ListView x:Name="displayRecord" ItemsSource="{Binding UpdateSourceEventName=date}">
+                <ListView.Header>
+                    <Grid>
+                        <Label Grid.Column="0" Text="Date" HorizontalOptions="Center" FontAttributes="Bold"/>
+                        <Label Grid.Column="1" Text="Time" HorizontalOptions="Center" FontAttributes="Bold" />
+                        <Label Grid.Column="2" Text="From" HorizontalOptions="Center" FontAttributes="Bold"/>
+                        <Label Grid.Column="3" Text="Till" HorizontalOptions="Center" FontAttributes="Bold" />
+                    </Grid>
+                </ListView.Header>
+
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Grid>
+                                <Label Text="{Binding DateRecorded}" HorizontalOptions="Center" />
+                                <Label Grid.Column="0" Text="{Binding Stdate}" HorizontalOptions="Center" />
+                                <Label Grid.Column="1" Text="{Binding Sttime}" HorizontalOptions="Center" />
+                                <Label Grid.Column="2" Text="{Binding SDate}" HorizontalOptions="Center" />
+                                <Label Grid.Column="3" Text="{Binding EDate}" HorizontalOptions="Center" />
+                            </Grid>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </StackLayout>
+
+    </ContentPage>
+</TabbedPage>

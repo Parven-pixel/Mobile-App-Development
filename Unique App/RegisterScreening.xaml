@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+             x:Class="Unique_App.RegisterScreening"
+             Title="Screening Slot" BackgroundColor="White">
+
+    <ContentPage.Content>
+        <ScrollView>
+            <StackLayout  BackgroundColor="White">
+            
+            <Image Source="Dewan.jpg" />
+
+            <StackLayout HorizontalOptions="CenterAndExpand" BackgroundColor="White">
+                <Label Text=" Dewan Seri Sarjana" Style="{DynamicResource SubtitleStyle}" />
+                <StackLayout HorizontalOptions="CenterAndExpand">
+                    <Label Text=" Location" Style="{DynamicResource BodyStyle}" />
+                    <Label Text=" " Style="{DynamicResource BodyStyle}" />
+                </StackLayout>
+            </StackLayout>
+
+            <StackLayout>
+                <FlexLayout Direction="Row" AlignItems="Start" JustifyContent="SpaceEvenly">
+                    <ImageButton Source="calendar.png" BackgroundColor="Transparent" WidthRequest="50" HeightRequest="50" IsVisible="true" HorizontalOptions="Start" />
+                    <Picker x:Name="Picker" SelectedIndexChanged="Picker_SelectedIndexChanged" WidthRequest="150" HorizontalTextAlignment="Center"/>
+                </FlexLayout>
+                </StackLayout>
+
+                    <StackLayout>
+                <FlexLayout Direction="Row" AlignItems="Center" JustifyContent="SpaceEvenly">
+                    <ImageButton Source="time.png" BackgroundColor="White" WidthRequest="50" HeightRequest="50" IsVisible="true"  HorizontalOptions="Start" />
+                    <Picker x:Name="Picker2" SelectedIndexChanged="Picker2_SelectedIndexChanged"  WidthRequest="150" HorizontalTextAlignment="Center"/>
+                </FlexLayout>
+            </StackLayout>
+
+            <StackLayout HorizontalOptions="CenterAndExpand">
+                <Label Text=" " Style="{DynamicResource BodyStyle}" />
+                <Label Text=" " Style="{DynamicResource BodyStyle}" />
+                <Label Text=" " Style="{DynamicResource BodyStyle}" />
+            </StackLayout>
+
+                <Button x:Name="btnSave" Text="Confirm" Clicked="btnSave_Clicked" BackgroundColor=" #9516F8" BorderColor="WhiteSmoke" TextColor="White" Margin="20"/>
+
+
+        </StackLayout>
+            </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

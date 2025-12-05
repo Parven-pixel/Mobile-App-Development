@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Unique_App.SOP_Page"
+             Title="Standard Operating Procedure">
+    
+    <Grid Padding="18" Margin="1,15,10,0">
+      
+        <Grid.RowDefinitions>
+            <RowDefinition  Height="170" ></RowDefinition>
+            <RowDefinition Height="150"></RowDefinition>
+        </Grid.RowDefinitions>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="350"></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <StackLayout>
+            <Label Text="" Style="{DynamicResource TitleStyle}" FontSize="Large"></Label>
+
+            <StackLayout Grid.Row="0" Grid.Column="0" BackgroundColor="white"  >
+            
+                <Image Source="uniten2" IsEnabled="False" ></Image>
+                <Label Text="" Style="{DynamicResource TitleStyle}" FontSize="Large"></Label>
+                <Label Text="" Style="{DynamicResource TitleStyle}" FontSize="Large"></Label>
+                <Label Text="" Style="{DynamicResource TitleStyle}" FontSize="Large"></Label>
+                <Image Source="uniten2" IsEnabled="False"  ></Image>
+
+            </StackLayout>
+        </StackLayout>
+
+
+
+
+
+
+
+
+
+        <Button Text="SPORT FACILITIES"  Grid.Row="1" Grid.Column="0" BackgroundColor=" #9516F8" TextColor="White" Clicked="Button_Clicked" VerticalOptions="Center" />
+        <Button Text="MKN"  Grid.Row="2" Grid.Column="0" BackgroundColor=" #9516F8" TextColor="White" Clicked="Button_Clicked_1" VerticalOptions="Center" Margin="0,100,0,0" />
+
+
+
+    </Grid>
+</ContentPage>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="Unique_App.MainPage"  BackgroundColor="White" BackgroundImageSource="splash" >
+    <ScrollView>
+
+        <StackLayout >
+
+            <StackLayout Margin="20" VerticalOptions="EndAndExpand" Spacing="20" Orientation="Vertical" BackgroundColor="Transparent">
+                <!-- <Entry Placeholder="User New Email"  x:Name="UserNewEmail"></Entry>
+        <Entry Placeholder="User New Password"  x:Name="UserNewPassword"></Entry>
+            <Button BackgroundColor="Black" TextColor="White" Text="Signup" Clicked="signupbutton_Clicked" x:Name="signupbutton"/>-->
+
+
+                <Entry Placeholder="Email Address"  x:Name="UserLoginEmail" TextColor="White" PlaceholderColor="White"></Entry>
+                <Entry Placeholder=" Password"  x:Name="UserLoginPassword" TextColor="White" PlaceholderColor="White" IsPassword="True" ></Entry>
+                <Button BackgroundColor=" white" Clicked="loginbutton_Clicked" TextColor="Black" Text="Login"  x:Name="loginbutton"/>
+            </StackLayout>
+        </StackLayout>
+
+    </ScrollView>
+
+</ContentPage>
